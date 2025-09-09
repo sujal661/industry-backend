@@ -1,0 +1,24 @@
+###
+GET http://localhost:3000
+
+
+### TO REGISTER USER
+
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username":"sujalu",
+    "password":"12345"
+}
+
+
+
+### TO LOGIN USER
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username":"sujalu",
+    "password":"12345"
+}
